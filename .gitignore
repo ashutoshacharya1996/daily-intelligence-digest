@@ -4,3 +4,9 @@ __pycache__/
 daily_digest.md
 docs/index.html
 docs/.nojekyll
+
+# iPhone widget build output (checker pictures, page, sample replies)
+nifty-widget/*
+!nifty-widget/widget.js
+!nifty-widget/widget.json
+!nifty-widget/look.json
